@@ -65,8 +65,8 @@ static bool use_wifi = false;
 static bool logging = true;
 String dataMessage;
 char timestamp[20] ="";
-const char *ssid = "MVEM1";
-const char *pass = "E7#neptw";
+const char *ssid = "xxxxxx";
+const char *pass = "yyyyyyyy";
 
 // --- Battery ADC ---
 #define BAT_ADC_PIN  6
